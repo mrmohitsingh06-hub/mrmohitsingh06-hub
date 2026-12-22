@@ -97,6 +97,6 @@ To build a career in Data Analytics by applying analytical skills, learning new 
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mrmohitsingh06-hub&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrmohitsingh06-hub&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mrmohitsingh06-hub&theme=tokyonight&hide_border=true" />
 
 </div>
