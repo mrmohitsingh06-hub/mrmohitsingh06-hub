@@ -4,7 +4,7 @@ Aspiring Data Analyst | Excel | Power BI | SQL
 
 Welcome to my GitHub profile! I'm passionate about data analytics and transforming raw data into meaningful insights through data visualization and reporting.
 
-🛠️ Technical Skills
+## 🛠️  Technical Skills
 
 - Microsoft Excel: Pivot Tables, Pivot Charts, Slicers, Dashboards
 - Power BI: Data Visualization, Power Query, DAX
@@ -13,10 +13,11 @@ Welcome to my GitHub profile! I'm passionate about data analytics and transformi
   ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
   ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
   ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
   ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 
-📊 Featured Projects
+## 📊 Featured Projects
 
 1. Swiggy Sales Analysis | Microsoft Excel
 
@@ -33,11 +34,11 @@ Welcome to my GitHub profile! I'm passionate about data analytics and transformi
 - Analyzed employee data of 1,200 employees.
 - Used Power Query and DAX to calculate HR KPIs.
 
-🎯 Career Objective
+## 🎯 Career Objective
 
 To build a career in Data Analytics by applying analytical skills, learning new technologies, and solving real-world business problems.
 
-📫 Connect With Me
+## 📫 Connect With Me
 
 - - 🐙 GitHub: [Mrmohitsingh06-hub](https://github.com/Mrmohitsingh06-hub)
 - 💼 LinkedIn: [Mohit Singh](https://www.linkedin.com/in/mohit-rajput-4715a6386/)
