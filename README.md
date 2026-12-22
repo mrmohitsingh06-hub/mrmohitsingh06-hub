@@ -1,8 +1,29 @@
-## Hi, I'm Mohit Singh 👋
+Hi, I'm Mohit Singh 👋
 
-Aspiring Data Analyst | Excel | Power BI | SQL
+Aspiring Data Analyst | Excel | Power BI | SQL | Python
 
-Welcome to my GitHub profile! I'm passionate about data analytics and transforming raw data into meaningful insights through data visualization and reporting.
+I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support smarter business decisions.
+
+I enjoy working with data, identifying trends, building interactive dashboards, and presenting insights through clear and impactful visualizations.
+
+💡 What I Bring
+
+- Data Analysis: Analyzing datasets to identify trends, patterns, and business insights.
+- Microsoft Excel: Advanced Excel, Pivot Tables, Pivot Charts, and Interactive Dashboards.
+- Power BI: Interactive dashboards, Power Query, and DAX.
+- SQL: Data querying, filtering, and analysis.
+- Python: Developing programming and data analysis skills.
+
+🚀 Featured Projects
+
+- Swiggy Sales Analysis: Interactive Excel dashboard for sales analysis and business insights.
+- HR Analytics Dashboard: 5-page Power BI dashboard analyzing employee data and HR KPIs.
+
+🎯 My Goal
+
+To leverage data analytics skills to solve real-world business problems, generate actionable insights, and contribute to data-driven decision-making.
+
+I believe every dataset tells a story — my goal is to uncover it.
 
 ## 🛠️  Technical Skills
 
