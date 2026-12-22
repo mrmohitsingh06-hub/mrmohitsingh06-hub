@@ -1,6 +1,14 @@
-## Hi, I'm Mohit Singh 👋
+<div align="center">
 
-Aspiring Data Analyst | Excel | Power BI | SQL | Python
+# 👋 Hi, I'm Mohit Singh
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Excel+%7C+Power+BI+%7C+SQL+%7C+Python;Turning+Data+into+Meaningful+Insights" />
+
+<p>
+  <b>Data Analytics Enthusiast | Dashboard Developer</b>
+</p>
+
+</div>
 
 I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support smarter business decisions.
 
