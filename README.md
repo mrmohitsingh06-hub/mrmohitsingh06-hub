@@ -23,6 +23,7 @@ Welcome to my GitHub profile! I'm passionate about data analytics and transformi
 - Developed an interactive sales dashboard.
 - Used Pivot Tables, Pivot Charts and Slicers.
 - Analyzed sales data and presented insights.
+- [![Swiggy Sales Analysis](https://github-readme-stats.vercel.app/api/pin/?username=Mrmohitsingh06-hub&repo=Swiggy_Sales_Analysis&theme=tokyonight)](https://github.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis)
 
 🔗 "View Project on GitHub" (https://github.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis)
 
