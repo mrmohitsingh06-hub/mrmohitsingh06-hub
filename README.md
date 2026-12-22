@@ -1,7 +1,4 @@
-<div align="center">
-  <img src="./Mohit_Data_Analyst_Banner.jpg" width="100%" alt="Mohit Singh Data Analyst Banner"/>
-</div>
-<div align="center">
+
 
 # 👋 Hi, I'm Mohit Singh
 
