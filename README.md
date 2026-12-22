@@ -1,4 +1,4 @@
-Hi, I'm Mohit Singh 👋
+## Hi, I'm Mohit Singh 👋
 
 Aspiring Data Analyst | Excel | Power BI | SQL | Python
 
