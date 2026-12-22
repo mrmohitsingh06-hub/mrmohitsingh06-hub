@@ -46,6 +46,12 @@ I believe every dataset tells a story — my goal is to uncover it.
 <img src="https://skillicons.dev/icons?i=excel,powerbi,python,mysql,git,github" />
 
 </div>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+
+</div>
 
 
 ## 📊 Featured Projects
