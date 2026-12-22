@@ -11,10 +11,6 @@
 
 </div>
 
-<p>
-  <b>Data Analytics Enthusiast | Dashboard Developer</b>
-</p>
-
 </div>
 
 I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support smarter business decisions.
