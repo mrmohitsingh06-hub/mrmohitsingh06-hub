@@ -39,11 +39,13 @@ I believe every dataset tells a story — my goal is to uncover it.
 - Power BI: Data Visualization, Power Query, DAX
 - SQL: Data querying and analysis
 - Data Analytics: Data Cleaning, Data Analysis, Reporting
-  ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-  ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-  ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+  <div align="center">
+
+### 💻 Tech Stack
+
+<img src="https://skillicons.dev/icons?i=excel,powerbi,python,mysql,git,github" />
+
+</div>
 
 
 ## 📊 Featured Projects
