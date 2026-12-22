@@ -61,7 +61,16 @@ I believe every dataset tells a story — my goal is to uncover it.
 - Developed an interactive sales dashboard.
 - Used Pivot Tables, Pivot Charts and Slicers.
 - Analyzed sales data and presented insights.
-- [![Swiggy Sales Analysis](https://github-readme-stats.vercel.app/api/pin/?username=Mrmohitsingh06-hub&repo=Swiggy_Sales_Analysis&theme=tokyonight)](https://github.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis)
+
+- <div align="center">
+
+## 🚀 Featured Projects
+
+<a href="https://github.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mrmohitsingh06-hub&repo=Swiggy_Sales_Analysis&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
 
 🔗 "View Project on GitHub" (https://github.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis)
 
