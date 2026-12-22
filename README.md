@@ -33,4 +33,5 @@ To build a career in Data Analytics by applying analytical skills, learning new 
 
 📫 Connect With Me
 
-- GitHub: "Mrmohitsingh06-hub" (https://github.com/Mrmohitsingh06-hub)
+- - 🐙 GitHub: [Mrmohitsingh06-hub](https://github.com/Mrmohitsingh06-hub)
+- 💼 LinkedIn: [Mohit Singh](https://www.linkedin.com/in/mohit-rajput-4715a6386/)
