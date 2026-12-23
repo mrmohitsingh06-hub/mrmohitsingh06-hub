@@ -1,7 +1,7 @@
 
 
 </div>
-[23-12-2026 14:47] MSR Analytics: <h1 align="center">👋 Hi, I'm Mohit Singh</h1>
+ <h1 align="center">👋 Hi, I'm Mohit Singh</h1>
 
 <h3 align="center">Aspiring Data Analyst | Power BI | SQL | Excel</h3>
 
