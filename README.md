@@ -117,19 +117,6 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 
 
-## 📫 Connect With Me
-
-
-<div> 
- <p align="center"> 
-  
-
-- 🐙 GitHub: [Mrmohitsingh06-hub](https://github.com/Mrmohitsingh06-hub)
-- 💼 LinkedIn: [Mohit Singh](https://www.linkedin.com/in/mohit-rajput-4715a6386/)
-<div/>
-
-
-
 ## 📸 My Dashboard Preview
 
 ![Swiggy Sales Dashboard](https://raw.githubusercontent.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis/main/Swiggy_Dashboard.png)
