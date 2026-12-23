@@ -100,6 +100,9 @@ I believe every dataset tells a story — my goal is to uncover it.
 </a>
 
 </div>
+
+
+
 🔗 "View Project on GitHub" (https://github.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis)
 
 
@@ -110,10 +113,16 @@ I believe every dataset tells a story — my goal is to uncover it.
 - Analyzed employee data of 1,200 employees.
 - Used Power Query and DAX to calculate HR KPIs.
 
+
+
 ## 📫 Connect With Me
-<div> <p align="center"> 
-- - 🐙 GitHub: [Mrmohitsingh06-hub](https://github.com/Mrmohitsingh06-hub)
+
+
+<div> 
+ <p align="center"> 
+- 🐙 GitHub: [Mrmohitsingh06-hub](https://github.com/Mrmohitsingh06-hub)
 - 💼 LinkedIn: [Mohit Singh](https://www.linkedin.com/in/mohit-rajput-4715a6386/)
+  
 </div>
 
 
