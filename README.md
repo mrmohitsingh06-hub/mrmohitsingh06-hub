@@ -76,6 +76,13 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 <div align="center">
 
+## Current Focus
+
+Strengthening Python for analytics & ML
+Practicing advanced SQL (window functions, CTEs)
+Building polished Power BI dashboards
+Preparing for Data Analyst roles
+
 ## 📊 Featured Projects
 
 1. Swiggy Sales Analysis | Microsoft Excel
