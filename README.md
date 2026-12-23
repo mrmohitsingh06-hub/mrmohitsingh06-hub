@@ -123,6 +123,13 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 <div align="center">
 
+## Personal Motto
+
+    Learn continuously, build confidently, grow consistently
+
+## ⭐ If you like my work
+   
+   Give a ⭐ to my repositories and connect with me!
 
 
 ## 🐍 My GitHub Contributions
