@@ -87,7 +87,7 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 ## 📊 Featured Projects
 
-1. Swiggy Sales Analysis | Microsoft Excel
+# 1. Swiggy Sales Analysis | Microsoft Excel
 
 - Developed an interactive sales dashboard.
 - Used Pivot Tables, Pivot Charts and Slicers.
@@ -107,7 +107,9 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 
 
-2. HR Analytics Dashboard | Power BI
+
+
+# 2. HR Analytics Dashboard | Power BI
 
 - Created a 5-page interactive HR Analytics Dashboard.
 - Analyzed employee data of 1,200 employees.
@@ -120,10 +122,12 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 <div> 
  <p align="center"> 
+  
+
 - 🐙 GitHub: [Mrmohitsingh06-hub](https://github.com/Mrmohitsingh06-hub)
 - 💼 LinkedIn: [Mohit Singh](https://www.linkedin.com/in/mohit-rajput-4715a6386/)
-  
-</div>
+
+
 
 
 ## 📸 My Dashboard Preview
