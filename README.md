@@ -26,7 +26,7 @@
 <h2>👨‍💻 About Me</h2>
 
 - 📊 Aspiring Data Analyst passionate about data and insights.
-- 💡 Skilled in Excel, SQL and Power BI.
+- 💡 Skilled in Excel, SQL, Power BI, Python, Pandas, Numpy and matplotlib.
 - 📈 Interested in Data Visualization and Business Intelligence.
 - 🚀 Building real-world Data Analytics projects.
 - 🎯 Focused on improving analytical and problem-solving skills.
@@ -38,10 +38,6 @@
 
 </div>
 
-I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support smarter business decisions.
-
-I enjoy working with data, identifying trends, building interactive dashboards, and presenting insights through clear and impactful visualizations.
-
 💡 What I Bring
 
 - Data Analysis: Analyzing datasets to identify trends, patterns, and business insights.
@@ -50,37 +46,25 @@ I enjoy working with data, identifying trends, building interactive dashboards, 
 - SQL: Data querying, filtering, and analysis.
 - Python: Developing programming and data analysis skills.
 
-🚀 Featured Projects
-
-- Swiggy Sales Analysis: Interactive Excel dashboard for sales analysis and business insights.
-- HR Analytics Dashboard: 5-page Power BI dashboard analyzing employee data and HR KPIs.
-
 🎯 My Goal
 
 To leverage data analytics skills to solve real-world business problems, generate actionable insights, and contribute to data-driven decision-making.
 
 I believe every dataset tells a story — my goal is to uncover it.
 
-## 🛠️  Technical Skills
+---
 
-- Microsoft Excel: Pivot Tables, Pivot Charts, Slicers, Dashboards
-- Power BI: Data Visualization, Power Query, DAX
-- SQL: Data querying and analysis
-- Data Analytics: Data Cleaning, Data Analysis, Reporting
-  <div align="center">
+<h2>🛠️ Tech Stack</h2>
 
-### 💻 Tech Stack
-
-<img src="https://skillicons.dev/icons?i=excel,powerbi,python,mysql,git,github" />
-
-</div>
-<div align="center">
-
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-
-</div>
-
+<p align="left">
+  <img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ## 📊 Featured Projects
 
