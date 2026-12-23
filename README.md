@@ -74,7 +74,7 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 </div>
 
-<div align="center">
+<div>
 
 ## Current Focus
 
@@ -91,7 +91,7 @@ Preparing for Data Analyst roles
 - Used Pivot Tables, Pivot Charts and Slicers.
 - Analyzed sales data and presented insights.
 
-- <div align="center">
+- 
 
 <a href="https://github.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mrmohitsingh06-hub&repo=Swiggy_Sales_Analysis&theme=tokyonight&hide_border=true" />
