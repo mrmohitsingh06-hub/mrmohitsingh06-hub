@@ -121,7 +121,7 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 ![Swiggy Sales Dashboard](https://raw.githubusercontent.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis/main/Swiggy_Dashboard.png)
 
-<div align="center">
+
 
 ## Personal Motto
 
