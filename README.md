@@ -67,7 +67,7 @@ I believe every dataset tells a story — my goal is to uncover it.
 </p>
 
 ## 📊 GitHub Analytics
-
+<div> <p align="center">
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mrmohitsingh06-hub&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mrmohitsingh06-hub&theme=tokyonight&hide_border=true" />
