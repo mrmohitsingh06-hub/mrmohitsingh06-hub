@@ -78,10 +78,12 @@ I believe every dataset tells a story — my goal is to uncover it.
 
 ## Current Focus
 
-Strengthening Python for analytics & ML
-Practicing advanced SQL (window functions, CTEs)
-Building polished Power BI dashboards
-Preparing for Data Analyst roles
+* Strengthening Python for analytics & ML.
+* Practicing advanced SQL (window functions, CTEs).
+* Building polished Power BI dashboards.
+* Preparing for Data Analyst roles.
+
+
 
 ## 📊 Featured Projects
 
@@ -98,8 +100,9 @@ Preparing for Data Analyst roles
 </a>
 
 </div>
-
 🔗 "View Project on GitHub" (https://github.com/Mrmohitsingh06-hub/Swiggy_Sales_Analysis)
+
+
 
 2. HR Analytics Dashboard | Power BI
 
@@ -108,9 +111,11 @@ Preparing for Data Analyst roles
 - Used Power Query and DAX to calculate HR KPIs.
 
 ## 📫 Connect With Me
-
+<div> <p align="center"> 
 - - 🐙 GitHub: [Mrmohitsingh06-hub](https://github.com/Mrmohitsingh06-hub)
 - 💼 LinkedIn: [Mohit Singh](https://www.linkedin.com/in/mohit-rajput-4715a6386/)
+</div>
+
 
 ## 📸 My Dashboard Preview
 
