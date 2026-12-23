@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Excel+%7C+Power+BI+%7C+SQL+%7C+Python;Turning+Data+into+Meaningful+Insights" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00008B&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Excel+%7C+Power+BI+%7C+SQL+%7C+Python;Turning+Data+into+Meaningful+Insights" />
 
 <p>
   <b>Data Analytics Enthusiast | Dashboard Developer</b>
@@ -66,6 +66,16 @@ I believe every dataset tells a story — my goal is to uncover it.
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
+## 📊 GitHub Analytics
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mrmohitsingh06-hub&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mrmohitsingh06-hub&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<div align="center">
+
 ## 📊 Featured Projects
 
 1. Swiggy Sales Analysis | Microsoft Excel
@@ -90,10 +100,6 @@ I believe every dataset tells a story — my goal is to uncover it.
 - Analyzed employee data of 1,200 employees.
 - Used Power Query and DAX to calculate HR KPIs.
 
-## 🎯 Career Objective
-
-To build a career in Data Analytics by applying analytical skills, learning new technologies, and solving real-world business problems.
-
 ## 📫 Connect With Me
 
 - - 🐙 GitHub: [Mrmohitsingh06-hub](https://github.com/Mrmohitsingh06-hub)
@@ -105,15 +111,7 @@ To build a career in Data Analytics by applying analytical skills, learning new 
 
 <div align="center">
 
-## 📊 GitHub Analytics
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mrmohitsingh06-hub&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mrmohitsingh06-hub&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
 
 ## 🐍 My GitHub Contributions
 
